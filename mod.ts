@@ -4,6 +4,9 @@
  * industry news. Zero dependencies; uses the global `fetch` and runs in Deno,
  * Node 18+ and Bun.
  *
+ * Get a free API key at [i-gaming.tools](https://i-gaming.tools/) and see the
+ * [API documentation](https://i-gaming.tools/docs/) for every field and filter.
+ *
  * @example
  * ```ts
  * import { IGamingToolsClient } from "@igamingtools/igaming-tools";
