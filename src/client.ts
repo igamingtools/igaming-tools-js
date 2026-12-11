@@ -21,7 +21,7 @@ import type {
 export const DEFAULT_BASE_URL = "https://i-gaming.tools/api/v1";
 
 /** Version of this package, sent in the `User-Agent` header where the runtime allows it. */
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 const USER_AGENT = `igaming-tools-jsr/${VERSION}`;
 const DEFAULT_TIMEOUT_MS = 30_000;
